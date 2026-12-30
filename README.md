@@ -19,20 +19,14 @@ This dashboard provides useful insights into sales, profit, orders, quantity and
 
 ## 📂 Project Structure
 
-```text
 Interactive-Sales-Dashboard/
-│
 ├── dashboard/
 │   └── Indian_Store_Sales_Dashboard.pbix
-│
 ├── data/
 │   └── store_sales_india.csv
-│
 ├── screenshots/
 │   └── dashboard.png.png
-│
 └── README.md
-```
 
 ## 📈 Dashboard Features
 - Total Sales analysis.
@@ -69,7 +63,12 @@ The dataset contains information about:
 3. Open `Indian_Store_Sales_Dashboard.pbix` using Power BI Desktop.
 4. If required, update the dataset source to the CSV file in the `data` folder.
 5. Explore the dashboard using interactive filters and visualizations.
-
+## 💡 Skills Demonstrated
+- Data Visualization
+- Business Intelligence
+- Data Analysis
+- Power BI Dashboard Development
+- Data Interpretation
 ## 🎓 Project Purpose
 This project was created for learning and practical experience in data analysis, business intelligence and Power BI dashboard development.
 
